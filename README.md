@@ -1,6 +1,6 @@
 # Heart Disease Risk Analytics (GitHub Pages)
 
-This repository contains a **GitHub Pages–deployed data analytics project** that explores clinical and lifestyle risk factors associated with heart disease. The project emphasizes **exploratory data analysis (EDA), reproducible reporting, and analytics-ready project structure**, mirroring real-world data analytics workflows.
+This repository is a data analysis explores clinical and lifestyle risk factors associated with heart disease. The project emphasizes **exploratory data analysis (EDA), reproducible reporting, and analytics-ready project structure**, mirroring real-world data analytics workflows.
 
 ---
 
