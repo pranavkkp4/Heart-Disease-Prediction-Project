@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heart Disease Risk Analytics</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="title">Heart Disease Risk Analytics</div>
+    <p class="subtitle">
+      A GitHub Pages–ready analytics mini-site based on <code>data/Heart_Disease_Prediction.csv</code>.
+      Includes EDA artifacts and a project structure designed for extension into predictive modeling and monitoring.
+    </p>
+  </header>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Dataset KPIs</h2>
+      <div class="kpi">
+        <div class="pill">
+          <div class="label">Rows</div>
+          <div class="value">270</div>
+        </div>
+        <div class="pill">
+          <div class="label">Positive Rate (target=1)</div>
+          <div class="value">0.444</div>
+        </div>
+        <div class="pill">
+          <div class="label">Avg Missingness (all columns)</div>
+          <div class="value">0.00%</div>
+        </div>
+      </div>
+      <div style="margin-top:10px;color:var(--muted);font-size:12px;">Target column: <code>Heart Disease</code> (Presence=1, Absence=0)</div>
+    </div>
+
+    <div class="card">
+      <h2>EDA Figures</h2>
+      <div class="imggrid">
+        
+      <div class="imgcard">
+        <div style="color:var(--muted);font-size:12px;margin:0 0 8px;">Age By Target</div>
+        <img src="assets/figures/age_by_target.png" alt="Age By Target">
+      </div>
+    
+      <div class="imgcard">
+        <div style="color:var(--muted);font-size:12px;margin:0 0 8px;">Cholesterol By Target</div>
+        <img src="assets/figures/cholesterol_by_target.png" alt="Cholesterol By Target">
+      </div>
+    
+      <div class="imgcard">
+        <div style="color:var(--muted);font-size:12px;margin:0 0 8px;">Correlation Matrix</div>
+        <img src="assets/figures/correlation_matrix.png" alt="Correlation Matrix">
+      </div>
+    
+      <div class="imgcard">
+        <div style="color:var(--muted);font-size:12px;margin:0 0 8px;">Target Distribution</div>
+        <img src="assets/figures/target_distribution.png" alt="Target Distribution">
+      </div>
+    
+      </div>
+    </div>
+
+    <div class="card half">
+      <h2>Enable GitHub Pages</h2>
+      <ol style="line-height:1.8; margin:0; padding-left:18px;">
+        <li>Push this repo to GitHub.</li>
+        <li>Go to <b>Settings → Pages</b>.</li>
+        <li>Select <b>Deploy from a branch</b>.</li>
+        <li>Choose <b>main</b> and <b>/(root)</b>.</li>
+      </ol>
+    </div>
+
+    <div class="card half">
+      <h2>Reproducibility</h2>
+      <div style="line-height:1.8;">
+        Rebuild figures locally:
+        <pre style="margin:10px 0 0; padding:12px; border-radius:12px; background:rgba(0,0,0,0.25); border:1px solid var(--border); overflow:auto;">pip install -r requirements.txt
+python scripts/build_reports.py</pre>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div><b>Purpose:</b> Portfolio-ready analytics artifact for internship applications (EDA + reporting + GitHub Pages).</div>
+    <div style="margin-top:6px;">Verify dataset licensing at the original source before redistribution.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
